@@ -1,0 +1,93 @@
+.container{
+    border:2px solid black;
+    height:600px;
+    padding-top:10px;
+    
+    
+    
+    
+}
+.child11{
+    padding-top:10px;
+    height:300px;
+    display:flex;
+    justify-content: space-around;
+   /* background-color: yellow;*/
+    
+}
+.child1{
+    width:250px;
+    height:250px;
+    background-color: lightblue;
+    /*border:2px solid red;*/
+}
+.child2{
+    width:250px;
+    height:250px;
+    background-color: lightgreen;
+    /*border:2px solid red;*/
+}
+.child3{
+    width:250px;
+    height:250px;
+   /* border:2px solid red;*/
+   background-color: lightcoral;
+}
+.child4{
+    width:250px;
+    height:250px;
+    background-color: lightgray;
+    /*border:2px solid red;*/
+}
+.child22{
+    display:flex;
+    justify-content:space-around;
+}
+.child5{
+    width:250px;
+    height:250px;
+    background-color: lightblue;
+   /* border:2px solid red;*/
+}
+.child6{
+    width:250px;
+    height:250px;
+    background-color: lightcoral;
+    /*border:2px solid red;*/
+}
+.child7{
+    width:250px;
+    height:250px;
+    background-color: lightgreen;
+    /*border:2px solid red;*/
+}
+.child8{
+    width:250px;
+    height:250px;
+    background-color: lightcoral;
+    /*border:2px solid red;*/
+}
+img{
+    width:100%;
+}
+.child11 :hover img{
+    display:none;
+    transition-duration: 0.3s;
+}
+.child22 :hover img{
+    display:none;
+}
+.child11 :hover .p1{
+    opacity:1;
+}
+.child22 :hover .p1{
+    opacity:1;
+}
+p{
+    opacity:0;
+
+}
+.p1{
+    font-size: 20px;    
+    color:black;
+}
